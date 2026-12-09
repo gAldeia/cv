@@ -82,9 +82,9 @@ sections:
     entries:
       - title: "Published Papers"
         bullets:
-          - "14 publications, 240+ citations since 2020."
+          - "15 publications; 302 citations (Google Scholar, December 2026)."
           - "Three journal articles (Philos. Trans. R. Soc. A., IEEE Trans. Evol. Comput., Genet. Program. Evolvable Mach.)"
-          - "Presented at international conferences (GECCO, ML4HC, WCCI CEC)."
+          - "Presented at international conferences (GECCO, ML4HC, ML4H, WCCI CEC)."
       - title: "Peer Review"
         bullets:
           - "12 journal, 13 conference, and 1 workshop reviews since 2022."
@@ -134,4 +134,3 @@ sections:
         location: "University of Washington, Seattle, WA"
         dates: "2026 (1 week)"
         bullets: "Completed a seven-day summer camp. Studied the full lifecycle of machine learning for healthcare projects and developed a project workbook applying the concepts to one of my postdoctoral research projects."
-        
