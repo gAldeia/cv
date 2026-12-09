@@ -232,9 +232,9 @@ layout: default
 <script>
   // Make my name bold in publications
   document.addEventListener('DOMContentLoaded', function() {
-    const bibliography = document.querySelector('.cv-section:last-of-type');
+    const bibliography = document.querySelector('.bibliography');
     if (bibliography) {
-      bibliography.innerHTML = bibliography.innerHTML.replace(/Aldeia, Guilherme Seidyo Imai/g, '<strong>Aldeia, Guilherme Seidyo Imai</strong>');
+      bibliography.innerHTML = bibliography.innerHTML.replace(/Imai Aldeia, G\. S\./g, '<strong>Imai Aldeia, G. S.</strong>');
     }
   });
 </script>

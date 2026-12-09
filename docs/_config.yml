@@ -50,7 +50,9 @@ scholar:
 
   source: ./_data
   bibliography: publications.bib
-  bibliography_template: '<p style="text-align: justify;">{{reference}}</p>'
+  bibliography_template: >-
+    {% assign pdf_path = '/assets/papers/' | append: entry.key | append: '.pdf' %}{% assign pdf_file = site.static_files | where: 'path', pdf_path | first %}<p style="text-align: justify;">{% if entry.url %}{% capture url_link %}<a href="{{ entry.url | escape }}">{{ entry.url | escape }}</a>{% endcapture %}{{ reference | replace: entry.url, url_link }}{% else %}{{ reference }}{% endif %}{% if pdf_file %} <a href="{{ pdf_path | relative_url | escape }}">[PDF{% if entry.pdf_note %}: {{ entry.pdf_note | escape }}{% endif %}]</a>{% endif %}</p>
+  # bibliography_template: '<p style="text-align: justify;">{{reference}}</p>'
   # bibliography_template: "{{reference}}"
 
   replace_strings: true
