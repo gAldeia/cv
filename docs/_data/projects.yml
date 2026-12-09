@@ -1,12 +1,17 @@
 entries:
+  - title: "Deep Time-to-Event Models for Intrapartum Fetal Monitoring"
+    location: "Boston Children's Hospital"
+    dates: "2026 - ongoing"
+    bullets:
+      - "Developed deep time-to-event models using fetal heart rate and uterine activity to estimate delivery timing and the risk of fetal acidosis during labor. Evaluated the models on internal and external cohorts."
   - title: "Large Language Models for Computable Phenotypes and Medical Calculators"
     location: "Boston Children's Hospital"
-    dates: "2025 - ongoing"
+    dates: "2024 - 2026"
     bullets:
       - "Developed computable phenotypes and medical calculators from EHR data using large language models. Evaluated both proprietary and open-source models for medical tasks. Combined black-box optimization with LLM-generated code to improve sensitivity and specificity."
-  - title: "Learning Computable Phenotypes for Hypertension and it's subtypes"
+  - title: "Learning Computable Phenotypes for Hypertension and its Subtypes"
     location: "Boston Children's Hospital"
-    dates: "2023 - ongoing"
+    dates: "2023-2025"
     bullets:
       - "Generated computable phenotypes for hypertension from EHR data using symbolic regression and language models. Designed and evaluated prompts, and combined symbolic regression with LLMs for code generation. Assessed phenotype performance on EHR data."
   - title: "Signal and Noise Correlation in Simulated Neural Activity"
